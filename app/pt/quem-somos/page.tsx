@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import { InstitutionalPage } from "../../ui/InstitutionalPage";
 
 export const metadata: Metadata = {
-  title: "Quem Somos - AirPay",
-  description: "Quem o AirPay serve: builders, operadores locais, devs de wallet e comunidades criando trilhos locais resilientes.",
+  title: "Quem Somos - OffAir",
+  description: "Quem o OffAir serve: builders, operadores locais, devs de wallet e comunidades criando trilhos locais resilientes.",
   alternates: {
     canonical: "/pt/quem-somos",
     languages: {

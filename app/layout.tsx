@@ -4,17 +4,17 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://airpay.digital-directive.com"),
   title: {
-    default: "AirPay - Risk-Controlled Offline Payment Protocol",
-    template: "%s | AirPay",
+    default: "OffAir - Risk-Controlled Offline Payment Protocol",
+    template: "%s | OffAir",
   },
   description:
-    "AirPay is a devnet MVP for bounded offline promises, reserve-backed capacity, tamper-evident journals, and deferred Solana clearing.",
+    "OffAir is a devnet MVP for bounded offline promises, reserve-backed capacity, tamper-evident journals, and deferred Solana clearing.",
   openGraph: {
-    title: "AirPay - Risk-Controlled Offline Payment Protocol",
+    title: "OffAir - Risk-Controlled Offline Payment Protocol",
     description:
       "A trust-aware offline promise protocol with backend risk policy, OffAir reserves, and Solana audit trails.",
     url: "https://airpay.digital-directive.com",
-    siteName: "AirPay",
+    siteName: "OffAir",
     type: "website",
   },
   icons: {

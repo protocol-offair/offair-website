@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useRef, useState, type RefObject } from "react";
 
-import { AirPayLogo } from "./AirPayLogo";
+import { OffAirLogo } from "./OffAirLogo";
 import type { Locale, SiteCopy } from "./content";
 import {
   cinematicPhoneChapters,
@@ -721,7 +721,7 @@ function LocalDevice({
     <div data-local-device={role} className={["local-device-phone", isSender ? "local-device-sender" : "local-device-receiver"].join(" ")}>
       <div className="local-device-screen">
         <div className="flex items-center justify-between border-b border-white/10 px-2 py-1.5">
-          <AirPayLogo className="h-5 w-12" />
+          <OffAirLogo className="h-5 w-12" />
           <span className={["size-2", isSender ? "bg-[var(--cyan)]" : "bg-[var(--lime)]"].join(" ")} />
         </div>
         <div className="grid h-[calc(100%-2rem)] content-center gap-2 p-3">
@@ -978,7 +978,7 @@ function PhoneMotionApp({
   return (
     <div data-phone-motion-design="wallet-stack" className="h-full overflow-hidden bg-[#060806] text-left">
       <div className="flex h-9 items-center justify-between border-b border-white/10 bg-[#080c07] px-3">
-        <AirPayLogo className="h-5 w-14" />
+        <OffAirLogo className="h-5 w-14" />
         <span className="rounded-full border border-white/12 px-2 py-0.5 text-[8px] font-semibold uppercase tracking-normal text-[var(--lime)]">
           {activeAppCopy.status}
         </span>
@@ -1283,7 +1283,7 @@ export function PhoneAppSurface({
       ) : effectiveState.appMode === "opening" ? (
         <div className="grid h-full place-items-center bg-[radial-gradient(circle_at_50%_35%,rgba(184,243,90,0.26),transparent_42%),#071007] p-6 text-center">
           <div>
-            <AirPayLogo className="mx-auto h-32 w-36 drop-shadow-[0_18px_34px_rgba(55,214,202,0.28)]" />
+            <OffAirLogo className="mx-auto h-32 w-36 drop-shadow-[0_18px_34px_rgba(55,214,202,0.28)]" />
             <p className="mt-3 text-sm text-[var(--muted)]">{chapterCopy.screenDetail}</p>
             <div data-phone-motion-design="launch-stack" className="mt-5 grid gap-1.5">
               {appCopy.launchSteps.map((step, index) => (

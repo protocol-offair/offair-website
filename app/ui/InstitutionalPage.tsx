@@ -97,11 +97,11 @@ const copy: Record<Locale, Record<InstitutionalPageKey, PageCopy>> = {
         github: "GitHub",
         language: "PT",
       },
-      back: "Back to AirPay",
+      back: "Back to OffAir",
       kicker: "Who we are",
       title: "An open protocol effort for resilient local value exchange.",
       body:
-        "AirPay is built around a narrow promise: keep local crypto settlement workflows usable during connectivity failure without pretending offline promises are final money.",
+        "OffAir is built around a narrow promise: keep local crypto settlement workflows usable during connectivity failure without pretending offline promises are final money.",
       primary: "Inspect the repository",
       secondary: "See technology",
       visualTitle: "Community surface",
@@ -111,7 +111,7 @@ const copy: Record<Locale, Record<InstitutionalPageKey, PageCopy>> = {
         {
           label: "01",
           title: "Non-custodial by default",
-          body: "Users control wallet keys and signatures. AirPay should not be framed as a custody account or stored-value product.",
+          body: "Users control wallet keys and signatures. OffAir should not be framed as a custody account or stored-value product.",
         },
         {
           label: "02",
@@ -124,7 +124,7 @@ const copy: Record<Locale, Record<InstitutionalPageKey, PageCopy>> = {
           body: "The repository, demos, and docs should help builders reproduce, audit, and extend the protocol.",
         },
       ],
-      sectionsTitle: "Who AirPay serves",
+      sectionsTitle: "Who OffAir serves",
       sections: [
         {
           title: "Local operators",
@@ -137,7 +137,7 @@ const copy: Record<Locale, Record<InstitutionalPageKey, PageCopy>> = {
           points: ["Public monorepo", "Devnet MVP evidence", "Contribution areas mapped by module"],
         },
       ],
-      note: "AirPay is a devnet MVP and protocol project. Public copy should stay precise, conservative, and inspectable.",
+      note: "OffAir is a devnet MVP and protocol project. Public copy should stay precise, conservative, and inspectable.",
     },
     backlog: {
       nav: {
@@ -149,7 +149,7 @@ const copy: Record<Locale, Record<InstitutionalPageKey, PageCopy>> = {
         github: "GitHub",
         language: "PT",
       },
-      back: "Back to AirPay",
+      back: "Back to OffAir",
       kicker: "Public backlog",
       title: "A transparent roadmap without pretending Mainnet Beta is already live.",
       body:
@@ -201,11 +201,11 @@ const copy: Record<Locale, Record<InstitutionalPageKey, PageCopy>> = {
         github: "GitHub",
         language: "PT",
       },
-      back: "Back to AirPay",
+      back: "Back to OffAir",
       kicker: "Technologies and flows",
       title: "The system map behind offline promises and deferred clearing.",
       body:
-        "AirPay combines a React Native wallet, local NFC/BLE discovery, shared TypeScript protocol logic, FastAPI sync services, and a native Solana program.",
+        "OffAir combines a React Native wallet, local NFC/BLE discovery, shared TypeScript protocol logic, FastAPI sync services, and a native Solana program.",
       primary: "Inspect code",
       secondary: "Download APK",
       visualTitle: "Protocol path",
@@ -255,11 +255,11 @@ const copy: Record<Locale, Record<InstitutionalPageKey, PageCopy>> = {
         github: "GitHub",
         language: "EN",
       },
-      back: "Voltar ao AirPay",
+      back: "Voltar ao OffAir",
       kicker: "Quem somos",
       title: "Um esforço de protocolo aberto para troca local de valor com resiliência.",
       body:
-        "AirPay nasce de uma promessa estreita: manter fluxos locais de liquidação cripto utilizáveis durante falhas de conectividade sem fingir que promessas offline são dinheiro final.",
+        "OffAir nasce de uma promessa estreita: manter fluxos locais de liquidação cripto utilizáveis durante falhas de conectividade sem fingir que promessas offline são dinheiro final.",
       primary: "Inspecionar repositório",
       secondary: "Ver tecnologia",
       visualTitle: "Superfície de comunidade",
@@ -269,7 +269,7 @@ const copy: Record<Locale, Record<InstitutionalPageKey, PageCopy>> = {
         {
           label: "01",
           title: "Non-custodial por padrão",
-          body: "Usuários controlam chaves e assinaturas. AirPay não deve parecer conta de custódia nem produto de valor armazenado.",
+          body: "Usuários controlam chaves e assinaturas. OffAir não deve parecer conta de custódia nem produto de valor armazenado.",
         },
         {
           label: "02",
@@ -282,7 +282,7 @@ const copy: Record<Locale, Record<InstitutionalPageKey, PageCopy>> = {
           body: "Repositório, demos e documentação devem ajudar builders a reproduzir, auditar e estender o protocolo.",
         },
       ],
-      sectionsTitle: "Para quem o AirPay existe",
+      sectionsTitle: "Para quem o OffAir existe",
       sections: [
         {
           title: "Operadores locais",
@@ -295,7 +295,7 @@ const copy: Record<Locale, Record<InstitutionalPageKey, PageCopy>> = {
           points: ["Monorepo público", "Evidência do MVP devnet", "Áreas de contribuição por módulo"],
         },
       ],
-      note: "AirPay é um MVP devnet e projeto de protocolo. A comunicação pública deve ser precisa, conservadora e auditável.",
+      note: "OffAir é um MVP devnet e projeto de protocolo. A comunicação pública deve ser precisa, conservadora e auditável.",
     },
     backlog: {
       nav: {
@@ -307,7 +307,7 @@ const copy: Record<Locale, Record<InstitutionalPageKey, PageCopy>> = {
         github: "GitHub",
         language: "EN",
       },
-      back: "Voltar ao AirPay",
+      back: "Voltar ao OffAir",
       kicker: "Backlog público",
       title: "Um roadmap transparente sem fingir que a Mainnet Beta já está live.",
       body:
@@ -359,11 +359,11 @@ const copy: Record<Locale, Record<InstitutionalPageKey, PageCopy>> = {
         github: "GitHub",
         language: "EN",
       },
-      back: "Voltar ao AirPay",
+      back: "Voltar ao OffAir",
       kicker: "Tecnologias e fluxos",
       title: "O mapa do sistema por trás de promessas offline e clearing diferido.",
       body:
-        "AirPay combina wallet React Native, descoberta local NFC/BLE, regras compartilhadas em TypeScript, serviços FastAPI de sync e um programa Solana nativo.",
+        "OffAir combina wallet React Native, descoberta local NFC/BLE, regras compartilhadas em TypeScript, serviços FastAPI de sync e um programa Solana nativo.",
       primary: "Inspecionar código",
       secondary: "Baixar APK",
       visualTitle: "Caminho do protocolo",
@@ -420,7 +420,7 @@ export function InstitutionalPage({ locale, page }: { locale: Locale; page: Inst
         <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8">
           <Link className="focus-ring inline-flex items-center gap-3" href={pageRoutes.home}>
             <span className="grid size-8 place-items-center bg-[#0e6f3b] text-sm font-semibold text-white">A</span>
-            <span className="text-sm font-semibold uppercase tracking-normal">AirPay</span>
+            <span className="text-sm font-semibold uppercase tracking-normal">OffAir</span>
           </Link>
           <div className="hidden items-center gap-6 text-sm text-[#536056] lg:flex">
             <Link className="focus-ring hover:text-[#0e6f3b]" href={pageRoutes.home}>{pageCopy.nav.product}</Link>

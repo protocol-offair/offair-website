@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import { InstitutionalPage } from "../ui/InstitutionalPage";
 
 export const metadata: Metadata = {
-  title: "About AirPay",
-  description: "Who AirPay is for: builders, local operators, wallet developers, and communities building resilient local payment rails.",
+  title: "About OffAir",
+  description: "Who OffAir is for: builders, local operators, wallet developers, and communities building resilient local payment rails.",
   alternates: {
     canonical: "/about",
     languages: {

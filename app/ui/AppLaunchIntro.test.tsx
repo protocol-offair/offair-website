@@ -27,7 +27,7 @@ describe("single phone launch", () => {
     expect(html).not.toContain('data-launch-phone-progress="true"');
   });
 
-  it("uses the official AirPay logo in the header and phone launch surface", () => {
+  it("uses the official OffAir logo in the header and phone launch surface", () => {
     const phoneHtml = renderToStaticMarkup(
       <PhoneAppSurface copy={content.en.cinematic} launching state={getCinematicPhoneState(0)} stage="inline" />,
     );
@@ -49,7 +49,7 @@ describe("single phone launch", () => {
     expect(html).not.toContain("bg-black/50");
   });
 
-  it("builds YouTube embeds for AirPay videos and playlists", () => {
+  it("builds YouTube embeds for OffAir videos and playlists", () => {
     const mvpEmbed = getYoutubeEmbedUrl("https://www.youtube.com/watch?v=wSlNUQv5ob0");
     const playlistEmbed = getYoutubeEmbedUrl("https://www.youtube.com/playlist?list=PLjuLKiMkc4NgS7HLp3YuuOCORhbzi98Oc");
 
@@ -129,7 +129,7 @@ describe("single phone launch", () => {
   });
 
   it("animates text changes with individual letter particles", () => {
-    const html = renderToStaticMarkup(<ParticleText as="h2" text="AirPay" className="" />);
+    const html = renderToStaticMarkup(<ParticleText as="h2" text="OffAir" className="" />);
 
     expect(html).toContain('data-particle-text="true"');
     expect(html).toContain('data-particle-webgl="true"');
@@ -138,11 +138,11 @@ describe("single phone launch", () => {
   });
 
   it("keeps particle letters grouped inside whole words for natural line breaks", () => {
-    const html = renderToStaticMarkup(<ParticleText as="h2" text="AirPay offline flow" className="" />);
+    const html = renderToStaticMarkup(<ParticleText as="h2" text="OffAir offline flow" className="" />);
 
     expect(html).toContain('data-particle-word="true"');
     expect(html.match(/data-particle-word="true"/g)?.length).toBe(3);
-    expect(html.match(/data-particle-letter="true"/g)?.length).toBe("AirPayofflineflow".length);
+    expect(html.match(/data-particle-letter="true"/g)?.length).toBe("OffAirofflineflow".length);
     expect(html).not.toContain("particle-letter-space");
   });
 
@@ -151,7 +151,7 @@ describe("single phone launch", () => {
 
     expect(html.match(/data-particle-text="true"/g)?.length).toBeGreaterThanOrEqual(12);
     expect(html).toContain('data-global-side-particle-stage="true"');
-    expect(html).toContain('aria-label="AirPay"');
+    expect(html).toContain('aria-label="OffAir"');
     expect(html).toContain('aria-label="Payments should not collapse just because the network is overloaded."');
   });
 

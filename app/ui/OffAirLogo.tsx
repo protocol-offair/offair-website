@@ -1,6 +1,6 @@
 import React from "react";
 
-export function AirPayLogo({
+export function OffAirLogo({
   className = "",
   imageClassName = "",
 }: {
@@ -11,7 +11,7 @@ export function AirPayLogo({
     <span data-airpay-logo="official" className={["inline-flex items-center justify-center", className].join(" ")}>
       <img
         src="/brand/airpay-logo.png"
-        alt="AirPay"
+        alt="OffAir"
         className={["block h-full w-full object-contain", imageClassName].join(" ")}
       />
     </span>

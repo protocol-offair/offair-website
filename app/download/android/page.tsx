@@ -8,14 +8,14 @@ import {
   latestAndroidApkUrl,
   latestAndroidMetadataUrl,
 } from "../../ui/content";
-import { AirPayLogo } from "../../ui/AirPayLogo";
+import { OffAirLogo } from "../../ui/OffAirLogo";
 
 export const dynamic = "force-static";
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  title: "AirPay Android APK",
-  description: "Download the latest AirPay Android MVP APK from the public GitHub release.",
+  title: "OffAir Android APK",
+  description: "Download the latest OffAir Android MVP APK from the public GitHub release.",
   alternates: {
     canonical: "/download/android",
     languages: {
@@ -33,7 +33,7 @@ export default function AndroidDownloadPage() {
       <div className="mx-auto flex min-h-screen max-w-5xl flex-col justify-center px-5 py-20 sm:px-8">
         <Link className="focus-ring mb-10 inline-flex w-fit items-center gap-2 text-sm text-[var(--muted)] hover:text-white" href="/">
           <ArrowLeft size={16} />
-          <AirPayLogo className="h-10 w-24" />
+          <OffAirLogo className="h-10 w-24" />
         </Link>
         <section className="border border-[rgba(184,243,90,0.35)] bg-[#0d120b]/92 p-8 sm:p-12">
           <div className="inline-flex items-center gap-2 border border-[rgba(184,243,90,0.32)] bg-[rgba(184,243,90,0.08)] px-3 py-2 text-sm text-[var(--lime)]">

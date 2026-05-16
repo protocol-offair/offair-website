@@ -64,12 +64,12 @@ interface BrandCopy {
 
 const brandCopy: Record<BrandLocale, BrandCopy> = {
   en: {
-    homeLabel: "AirPay",
+    homeLabel: "OffAir",
     languageLabel: "Português",
     kicker: "Brand manual",
     title: "Mature fintech UX, open-protocol language.",
     body:
-      "AirPay should feel simple, reliable, and fast like a modern financial app, while always communicating that it is a self-custody wallet and an offline-promise protocol with deferred clearing.",
+      "OffAir should feel simple, reliable, and fast like a modern financial app, while always communicating that it is a self-custody wallet and an offline-promise protocol with deferred clearing.",
     principlesLabel: "Principles",
     principles: [
       {
@@ -158,12 +158,12 @@ const brandCopy: Record<BrandLocale, BrandCopy> = {
     ],
   },
   pt: {
-    homeLabel: "AirPay",
+    homeLabel: "OffAir",
     languageLabel: "English",
     kicker: "Manual de marca",
     title: "UX de fintech madura, linguagem de protocolo aberto.",
     body:
-      "AirPay deve parecer simples, confiável e rápido como um app financeiro moderno, mas comunicar sempre que é uma wallet self-custody e um protocolo de promessas offline com clearing posterior.",
+      "OffAir deve parecer simples, confiável e rápido como um app financeiro moderno, mas comunicar sempre que é uma wallet self-custody e um protocolo de promessas offline com clearing posterior.",
     principlesLabel: "Princípios",
     principles: [
       {

@@ -140,14 +140,14 @@ export interface SiteCopy {
   };
 }
 
-export const githubUrl = "https://github.com/cardozoarthur/airpay";
+export const githubUrl = "https://github.com/protocol-offair";
 export const colosseumProjectUrl = "https://arena.colosseum.org/projects/explore/airpay";
 export const androidDownloadPageUrl = "/download/android";
 export const latestAndroidApkUrl = "/downloads/android/latest.apk";
 export const latestAndroidMetadataUrl = "/downloads/android/latest.json";
 export const githubLatestAndroidApkUrl =
-  "https://github.com/cardozoarthur/airpay/releases/latest/download/airpay-android-latest.apk";
-export const githubLatestReleaseUrl = "https://github.com/cardozoarthur/airpay/releases/latest";
+  "https://github.com/protocol-offair/mobair/releases/latest/download/mobair-android-latest.apk";
+export const githubLatestReleaseUrl = "https://github.com/protocol-offair/mobair/releases/latest";
 export const youtubePlaylistUrl =
   "https://youtube.com/playlist?list=PLjuLKiMkc4NgS7HLp3YuuOCORhbzi98Oc";
 export const youtubePitchUrl = "https://www.youtube.com/watch?v=wSlNUQv5ob0";
@@ -169,7 +169,7 @@ export const content: Record<Locale, SiteCopy> = {
     },
     hero: {
       eyebrow: "Devnet MVP / mainnet-ready protocol",
-      title: "AirPay",
+      title: "OffAir",
       subtitle:
         "Risk-aware deferred settlement infrastructure for bounded offline promises, reserve-backed capacity, and verifiable Solana clearing when connectivity returns.",
       primary: "View on GitHub",
@@ -184,13 +184,13 @@ export const content: Record<Locale, SiteCopy> = {
     },
     videos: {
       kicker: "Project videos",
-      title: "Start with the AirPay pitch.",
+      title: "Start with the OffAir pitch.",
       body:
         "Start with the investor pitch, then use the links below for real-device online, hybrid, offline promise creation, and reconnect sync evidence.",
       pitchLabel: "Investor pitch",
       openPitch: "Open pitch on YouTube",
       playlist: "Open full playlist",
-      linksTitle: "More AirPay videos",
+      linksTitle: "More OffAir videos",
       links: [
         {
           title: "MVP tests",
@@ -220,10 +220,10 @@ export const content: Record<Locale, SiteCopy> = {
       ],
     },
     whyDifferent: {
-      kicker: "Why AirPay is different",
+      kicker: "Why OffAir is different",
       title: "Not just offline wallet transfers. A trust-aware promise protocol.",
       body:
-        "AirPay is designed as a deferred-settlement payment protocol for risk-controlled offline promises. The user experience can look like a wallet, but the product boundary is economic control, verifiable evidence, and later clearing.",
+        "OffAir is designed as a deferred-settlement payment protocol for risk-controlled offline promises. The user experience can look like a wallet, but the product boundary is economic control, verifiable evidence, and later clearing.",
       columns: [
         {
           label: "Category",
@@ -238,7 +238,7 @@ export const content: Record<Locale, SiteCopy> = {
           ],
         },
         {
-          label: "AirPay",
+          label: "OffAir",
           title: "Offline promise protocol",
           body:
             "Makes the offline object explicit: a signed promise bounded by policy, reserve capacity, local trust state, and a claim lifecycle.",
@@ -251,15 +251,15 @@ export const content: Record<Locale, SiteCopy> = {
         },
       ],
       takeaway:
-        "AirPay competes on risk architecture and settlement accountability, not only on wallet UX.",
+        "OffAir competes on risk architecture and settlement accountability, not only on wallet UX.",
     },
     regulatoryPosture: {
       kicker: "SOL-native posture",
       title: "A protocol narrative before a digital-money narrative.",
       body:
-        "AirPay starts with native SOL, self-custody, user-controlled signing, and deferred crypto settlement. That does not remove regulatory analysis, but it keeps the MVP closer to protocol infrastructure than fiat-backed stored value.",
+        "OffAir starts with native SOL, self-custody, user-controlled signing, and deferred crypto settlement. That does not remove regulatory analysis, but it keeps the MVP closer to protocol infrastructure than fiat-backed stored value.",
       note:
-        "AirPay should never claim there is no regulatory risk. The responsible claim is narrower: no fiat custody, no redemption promise, no issued fiat-backed asset, and no promise that an offline exchange is final settlement.",
+        "OffAir should never claim there is no regulatory risk. The responsible claim is narrower: no fiat custody, no redemption promise, no issued fiat-backed asset, and no promise that an offline exchange is final settlement.",
       items: [
         {
           title: "Native blockchain asset",
@@ -267,7 +267,7 @@ export const content: Record<Locale, SiteCopy> = {
         },
         {
           title: "Non-custodial signing",
-          body: "Users control wallet keys and sign their own transfers or promises; AirPay is not positioned as a custody provider or stored-value product.",
+          body: "Users control wallet keys and sign their own transfers or promises; OffAir is not positioned as a custody provider or stored-value product.",
         },
         {
           title: "No fiat-value promise",
@@ -283,7 +283,7 @@ export const content: Record<Locale, SiteCopy> = {
       kicker: "Why it exists",
       title: "Payments should not collapse just because the network is overloaded.",
       body:
-        "AirPay combines wallet custody, local transport, cryptographic signatures, backend observability, and smart-contract settlement so merchants and users can keep operating through rural dead zones, large events, emergency outages, and unstable mobile networks without pretending offline promises are already final settlement.",
+        "OffAir combines wallet custody, local transport, cryptographic signatures, backend observability, and smart-contract settlement so merchants and users can keep operating through rural dead zones, large events, emergency outages, and unstable mobile networks without pretending offline promises are already final settlement.",
       items: [
         {
           title: "Direct when reachable",
@@ -320,9 +320,9 @@ export const content: Record<Locale, SiteCopy> = {
       chapters: {
         opening: {
           label: "App launch",
-          title: "The AirPay app opens before the protocol starts.",
+          title: "The OffAir app opens before the protocol starts.",
           body: "The phone wakes up with a launch-screen moment, then the app expands into the payment flow.",
-          screenTitle: "Opening AirPay",
+          screenTitle: "Opening OffAir",
           screenDetail: "Wallet app launching",
         },
         online: {
@@ -363,18 +363,18 @@ export const content: Record<Locale, SiteCopy> = {
       },
       videos: [
         {
-          title: "AirPay MVP demo",
+          title: "OffAir MVP demo",
           eyebrow: "MVP video",
           youtubeUrl: "https://www.youtube.com/watch?v=wSlNUQv5ob0",
         },
         {
-          title: "AirPay test flow",
+          title: "OffAir test flow",
           eyebrow: "Test video",
           youtubeUrl: "https://www.youtube.com/watch?v=kylnqN9nu8c",
         },
         {
-          title: "AirPay short demos playlist",
-          eyebrow: "AirPay playlist",
+          title: "OffAir short demos playlist",
+          eyebrow: "OffAir playlist",
           youtubeUrl: "https://www.youtube.com/playlist?list=PLjuLKiMkc4NgS7HLp3YuuOCORhbzi98Oc",
         },
       ],
@@ -435,7 +435,7 @@ export const content: Record<Locale, SiteCopy> = {
           videos: {
             status: "Watch demos",
             metricLabel: "Playlist",
-            metricValue: "AirPay",
+            metricValue: "OffAir",
             chips: ["MVP", "Tests", "Shorts"],
           },
         },
@@ -445,7 +445,7 @@ export const content: Record<Locale, SiteCopy> = {
       kicker: "Risk protocol",
       title: "Offline continuity is useful only when exposure is bounded.",
       body:
-        "AirPay keeps the offline path explicit: promises are created locally, constrained locally, and cleared later through a verifiable claim and settlement lifecycle.",
+        "OffAir keeps the offline path explicit: promises are created locally, constrained locally, and cleared later through a verifiable claim and settlement lifecycle.",
       items: [
         {
           title: "Reserve capacity",
@@ -505,7 +505,7 @@ export const content: Record<Locale, SiteCopy> = {
       kicker: "Risk model",
       title: "Offline payments are promises, so the system treats limits as a core product surface.",
       body:
-        "AirPay does not pretend an isolated promise is already final money. It constrains exposure before exchange and makes later reconciliation verifiable.",
+        "OffAir does not pretend an isolated promise is already final money. It constrains exposure before exchange and makes later reconciliation verifiable.",
       controls: [
         {
           title: "Policy-bound limits",
@@ -559,7 +559,7 @@ export const content: Record<Locale, SiteCopy> = {
     },
     download: {
       eyebrow: "Latest Android devnet MVP build",
-      title: "Install the current AirPay MVP APK.",
+      title: "Install the current OffAir MVP APK.",
       body:
         "This link points to the latest Android APK published with the GitHub release. Use it to test the mobile wallet, bounded offline promise flow, local transport bridge, and deferred synchronization screens.",
       apk: "Download latest APK",
@@ -582,7 +582,7 @@ export const content: Record<Locale, SiteCopy> = {
     },
     hero: {
       eyebrow: "MVP devnet / protocolo pronto para mainnet",
-      title: "AirPay",
+      title: "OffAir",
       subtitle:
         "Infraestrutura de liquidação diferida e consciente de risco para promessas offline limitadas, capacidade lastreada em reserva e clearing verificável na Solana quando a conectividade volta.",
       primary: "Ver no GitHub",
@@ -597,13 +597,13 @@ export const content: Record<Locale, SiteCopy> = {
     },
     videos: {
       kicker: "Vídeos do projeto",
-      title: "Comece pelo pitch do AirPay.",
+      title: "Comece pelo pitch do OffAir.",
       body:
         "Comece pelo pitch para investidores e use os links abaixo para evidências em dispositivos reais: online, híbrido, criação de promessa offline e caminho de sync ao reconectar.",
       pitchLabel: "Pitch para investidores",
       openPitch: "Abrir pitch no YouTube",
       playlist: "Abrir playlist completa",
-      linksTitle: "Mais vídeos do AirPay",
+      linksTitle: "Mais vídeos do OffAir",
       links: [
         {
           title: "Testes do MVP",
@@ -636,7 +636,7 @@ export const content: Record<Locale, SiteCopy> = {
       kicker: "Por que é diferente",
       title: "Não é só transferência offline entre carteiras. É um protocolo de promessa com risco controlado.",
       body:
-        "AirPay é um protocolo de pagamento com liquidação diferida para promessas offline controladas por risco. A experiência pode parecer uma wallet, mas o limite do produto é controle econômico, evidência verificável e clearing posterior.",
+        "OffAir é um protocolo de pagamento com liquidação diferida para promessas offline controladas por risco. A experiência pode parecer uma wallet, mas o limite do produto é controle econômico, evidência verificável e clearing posterior.",
       columns: [
         {
           label: "Categoria",
@@ -651,7 +651,7 @@ export const content: Record<Locale, SiteCopy> = {
           ],
         },
         {
-          label: "AirPay",
+          label: "OffAir",
           title: "Protocolo de promessa offline",
           body:
             "Torna explícito o objeto offline: uma promessa assinada e limitada por policy, capacidade de reserva, trust local e ciclo de claim.",
@@ -664,15 +664,15 @@ export const content: Record<Locale, SiteCopy> = {
         },
       ],
       takeaway:
-        "AirPay compete por arquitetura de risco e responsabilidade de liquidação, não apenas por UX de wallet.",
+        "OffAir compete por arquitetura de risco e responsabilidade de liquidação, não apenas por UX de wallet.",
     },
     regulatoryPosture: {
       kicker: "Postura SOL-native",
       title: "Narrativa de protocolo antes de narrativa de dinheiro digital.",
       body:
-        "AirPay começa com SOL nativo, autocustódia, assinatura controlada pelo usuário e liquidação cripto diferida. Isso não elimina análise regulatória, mas mantém o MVP mais próximo de infraestrutura de protocolo do que de valor armazenado lastreado em fiat.",
+        "OffAir começa com SOL nativo, autocustódia, assinatura controlada pelo usuário e liquidação cripto diferida. Isso não elimina análise regulatória, mas mantém o MVP mais próximo de infraestrutura de protocolo do que de valor armazenado lastreado em fiat.",
       note:
-        "AirPay nunca deve dizer que não há risco regulatório. A afirmação responsável é mais estreita: sem custódia fiat, sem promessa de resgate, sem emissão de ativo lastreado em fiat e sem promessa de que a troca offline é liquidação final.",
+        "OffAir nunca deve dizer que não há risco regulatório. A afirmação responsável é mais estreita: sem custódia fiat, sem promessa de resgate, sem emissão de ativo lastreado em fiat e sem promessa de que a troca offline é liquidação final.",
       items: [
         {
           title: "Ativo nativo da rede",
@@ -680,7 +680,7 @@ export const content: Record<Locale, SiteCopy> = {
         },
         {
           title: "Assinatura non-custodial",
-          body: "Usuários controlam as chaves e assinam transferências ou promessas; AirPay não se posiciona como custodiante ou produto de valor armazenado.",
+          body: "Usuários controlam as chaves e assinam transferências ou promessas; OffAir não se posiciona como custodiante ou produto de valor armazenado.",
         },
         {
           title: "Sem promessa fiat",
@@ -696,7 +696,7 @@ export const content: Record<Locale, SiteCopy> = {
       kicker: "Por que existe",
       title: "Pagamentos não deveriam parar só porque a rede está instável.",
       body:
-        "AirPay combina custódia de wallet, transporte local, assinaturas criptográficas, observabilidade backend e liquidação por smart contract para operar em áreas rurais, grandes eventos, emergências e redes móveis sobrecarregadas sem fingir que promessa offline já é liquidação final.",
+        "OffAir combina custódia de wallet, transporte local, assinaturas criptográficas, observabilidade backend e liquidação por smart contract para operar em áreas rurais, grandes eventos, emergências e redes móveis sobrecarregadas sem fingir que promessa offline já é liquidação final.",
       items: [
         {
           title: "Direto quando há rede",
@@ -733,9 +733,9 @@ export const content: Record<Locale, SiteCopy> = {
       chapters: {
         opening: {
           label: "Abrindo app",
-          title: "O app AirPay abre antes do protocolo começar.",
+          title: "O app OffAir abre antes do protocolo começar.",
           body: "O telefone acorda com uma tela de abertura, então o app expande para o fluxo de pagamento.",
-          screenTitle: "Abrindo AirPay",
+          screenTitle: "Abrindo OffAir",
           screenDetail: "Wallet app iniciando",
         },
         online: {
@@ -776,18 +776,18 @@ export const content: Record<Locale, SiteCopy> = {
       },
       videos: [
         {
-          title: "Demo MVP AirPay",
+          title: "Demo MVP OffAir",
           eyebrow: "Vídeo do MVP",
           youtubeUrl: "https://www.youtube.com/watch?v=wSlNUQv5ob0",
         },
         {
-          title: "Fluxo de testes AirPay",
+          title: "Fluxo de testes OffAir",
           eyebrow: "Vídeo de testes",
           youtubeUrl: "https://www.youtube.com/watch?v=kylnqN9nu8c",
         },
         {
-          title: "Playlist de vídeos curtos AirPay",
-          eyebrow: "Playlist AirPay",
+          title: "Playlist de vídeos curtos OffAir",
+          eyebrow: "Playlist OffAir",
           youtubeUrl: "https://www.youtube.com/playlist?list=PLjuLKiMkc4NgS7HLp3YuuOCORhbzi98Oc",
         },
       ],
@@ -848,7 +848,7 @@ export const content: Record<Locale, SiteCopy> = {
           videos: {
             status: "Ver demos",
             metricLabel: "Playlist",
-            metricValue: "AirPay",
+            metricValue: "OffAir",
             chips: ["MVP", "Testes", "Curtos"],
           },
         },
@@ -858,7 +858,7 @@ export const content: Record<Locale, SiteCopy> = {
       kicker: "Protocolo de risco",
       title: "Continuidade offline só é útil quando a exposição é limitada.",
       body:
-        "AirPay mantém o caminho offline explícito: promessas são criadas localmente, limitadas localmente e liquidadas depois por um ciclo verificável de claim e settlement.",
+        "OffAir mantém o caminho offline explícito: promessas são criadas localmente, limitadas localmente e liquidadas depois por um ciclo verificável de claim e settlement.",
       items: [
         {
           title: "Capacidade por reserva",
@@ -918,7 +918,7 @@ export const content: Record<Locale, SiteCopy> = {
       kicker: "Modelo de risco",
       title: "Pagamentos offline são promessas, então limites fazem parte do produto.",
       body:
-        "AirPay não trata uma promessa isolada como dinheiro finalizado. Ele limita exposição antes da troca e torna a reconciliação posterior verificável.",
+        "OffAir não trata uma promessa isolada como dinheiro finalizado. Ele limita exposição antes da troca e torna a reconciliação posterior verificável.",
       controls: [
         {
           title: "Limites por policy",
@@ -972,7 +972,7 @@ export const content: Record<Locale, SiteCopy> = {
     },
     download: {
       eyebrow: "Build Android mais recente do MVP devnet",
-      title: "Instale o APK atual do MVP AirPay.",
+      title: "Instale o APK atual do MVP OffAir.",
       body:
         "Este link aponta para o APK Android mais recente publicado na release do GitHub. Use para testar a wallet mobile, o fluxo de promessa offline limitada, a ponte de transporte local e as telas de sincronização diferida.",
       apk: "Baixar APK mais recente",

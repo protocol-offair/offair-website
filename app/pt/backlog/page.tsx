@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import { InstitutionalPage } from "../../ui/InstitutionalPage";
 
 export const metadata: Metadata = {
-  title: "Backlog AirPay",
-  description: "Backlog público do AirPay: polish do MVP devnet, preparação para Mainnet Beta controlada e integrações futuras de ecossistema.",
+  title: "Backlog OffAir",
+  description: "Backlog público do OffAir: polish do MVP devnet, preparação para Mainnet Beta controlada e integrações futuras de ecossistema.",
   alternates: {
     canonical: "/pt/backlog",
     languages: {

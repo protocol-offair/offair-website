@@ -3,9 +3,9 @@ import { WebsitePage } from "../ui/WebsitePage";
 import { content } from "../ui/content";
 
 export const metadata: Metadata = {
-  title: "AirPay - Protocolo de pagamentos offline com risco controlado",
+  title: "OffAir - Protocolo de pagamentos offline com risco controlado",
   description:
-    "AirPay é um MVP devnet para promessas offline limitadas, capacidade lastreada em reserva, journals verificáveis e clearing posterior na Solana.",
+    "OffAir é um MVP devnet para promessas offline limitadas, capacidade lastreada em reserva, journals verificáveis e clearing posterior na Solana.",
   alternates: {
     canonical: "/pt",
     languages: {

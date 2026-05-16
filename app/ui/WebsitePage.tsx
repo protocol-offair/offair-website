@@ -21,7 +21,7 @@ import {
   Zap,
 } from "lucide-react";
 
-import { AirPayLogo } from "./AirPayLogo";
+import { OffAirLogo } from "./OffAirLogo";
 import { HeroScene } from "./HeroScene";
 import { AppLaunchIntro } from "./AppLaunchIntro";
 import { CinematicPhoneMoment, GlobalCinematicPhone, ParticleText } from "./CinematicPhoneMoment";
@@ -66,7 +66,7 @@ function Header({ copy, locale }: { copy: SiteCopy; locale: Locale }) {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#060806]/78 backdrop-blur-xl">
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8">
         <Link href={locale === "en" ? "/" : "/pt"} className="focus-ring group inline-flex items-center">
-          <AirPayLogo className="h-12 w-28 transition-transform group-hover:scale-105" />
+          <OffAirLogo className="h-12 w-28 transition-transform group-hover:scale-105" />
         </Link>
         <div className="hidden items-center gap-7 text-sm text-[var(--muted)] lg:flex">
           {pageLinks.map((link) => (
@@ -589,7 +589,7 @@ function FinalCta({ copy, locale }: { copy: SiteCopy; locale: Locale }) {
           </a>
           <a
             className="focus-ring lift-link inline-flex h-12 items-center justify-center gap-2 border border-white/18 px-5 font-semibold text-white transition hover:border-[var(--cyan)] hover:bg-white/10"
-            href="https://github.com/cardozoarthur/airpay/blob/main/docs/demo-flow.md"
+            href="https://github.com/protocol-offair/offair-docs/blob/main/docs/demo-flow.md"
             target="_blank"
             rel="noreferrer"
           >
@@ -624,7 +624,7 @@ export function WebsitePage({ copy, locale }: { copy: SiteCopy; locale: Locale }
       <Roadmap copy={copy} />
       <FinalCta copy={copy} locale={locale} />
       <footer className="border-t border-white/10 px-5 py-8 text-center text-sm text-[var(--muted)]">
-        AirPay / Digital Directive / GitHub public project
+        OffAir / Digital Directive / GitHub public project
       </footer>
     </main>
   );

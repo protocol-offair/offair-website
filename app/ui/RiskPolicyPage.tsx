@@ -21,7 +21,7 @@ import {
   WifiOff,
 } from "lucide-react";
 
-import { AirPayLogo } from "./AirPayLogo";
+import { OffAirLogo } from "./OffAirLogo";
 import type { Locale } from "./content";
 import { githubUrl } from "./content";
 
@@ -177,12 +177,12 @@ const copy: Record<Locale, RiskPageCopy> = {
       brand: "/brand",
       language: "/pt/risco-policies",
     },
-    back: "Back to AirPay",
+    back: "Back to OffAir",
     hero: {
       kicker: "Risk system and policies",
-      title: "AirPay's trust layer for offline promises.",
+      title: "OffAir's trust layer for offline promises.",
       body:
-        "AirPay lets people create bounded offline payment promises, but it does not assume every device, wallet, or counterparty is safe. Score, trust, blocklists, quarantine, and policy limits work together like an immune system for local settlement.",
+        "OffAir lets people create bounded offline payment promises, but it does not assume every device, wallet, or counterparty is safe. Score, trust, blocklists, quarantine, and policy limits work together like an immune system for local settlement.",
       primary: "How the decision works",
       secondary: "See technology flows",
       statement: "Trust is earned, risk is bounded, settlement is verified after reconnect.",
@@ -195,7 +195,7 @@ const copy: Record<Locale, RiskPageCopy> = {
         "In the US, imagine a local diner, campus pop-up, or farmers market that lets known customers keep a small tab. People who come back and pay cleanly can get more flexibility. A stranger with inconsistent behavior gets a smaller limit or a warning.",
       exampleTitle: "The digital check idea",
       exampleBody:
-        "An AirPay offline promise behaves more like a signed digital check than instant final cash. The promise is created locally, then synchronized, claimed, and settled when connectivity returns.",
+        "An OffAir offline promise behaves more like a signed digital check than instant final cash. The promise is created locally, then synchronized, claimed, and settled when connectivity returns.",
     },
     score: {
       kicker: "What is score?",
@@ -209,7 +209,7 @@ const copy: Record<Locale, RiskPageCopy> = {
       ],
     },
     signals: {
-      title: "What AirPay observes",
+      title: "What OffAir observes",
       body:
         "The app looks for behavior that matters when there is no live server approval. Good evidence increases confidence. Unsettled or inconsistent evidence lowers it.",
       items: [
@@ -253,7 +253,7 @@ const copy: Record<Locale, RiskPageCopy> = {
           icon: BadgeCheck,
           title: "Campus seller with clean history",
           body:
-            "A student has used AirPay at club events for months, syncs often, and has no rejected claims. The app can allow a faster flow with a higher local limit.",
+            "A student has used OffAir at club events for months, syncs often, and has no rejected claims. The app can allow a faster flow with a higher local limit.",
         },
         {
           icon: CircleAlert,
@@ -272,7 +272,7 @@ const copy: Record<Locale, RiskPageCopy> = {
     policies: {
       title: "Local trust, blocklists, and quarantine",
       body:
-        "AirPay separates mild doubt from serious protocol risk. Not every suspicious signal needs a global ban.",
+        "OffAir separates mild doubt from serious protocol risk. Not every suspicious signal needs a global ban.",
       items: [
         {
           icon: Handshake,
@@ -297,7 +297,7 @@ const copy: Record<Locale, RiskPageCopy> = {
     identityHardening: {
       title: "Identity continuity without raw device tracking",
       body:
-        "AirPay no longer treats a fresh wallet as a completely fresh reputation. The app derives a private Device Reputation Anchor from salted local signals, then uses wallet lineage, cooldowns, and trust ceilings to make disposable-wallet abuse harder.",
+        "OffAir no longer treats a fresh wallet as a completely fresh reputation. The app derives a private Device Reputation Anchor from salted local signals, then uses wallet lineage, cooldowns, and trust ceilings to make disposable-wallet abuse harder.",
       items: [
         {
           icon: LockKeyhole,
@@ -347,7 +347,7 @@ const copy: Record<Locale, RiskPageCopy> = {
     tiers: {
       title: "Trust tiers shape the fast offline limit.",
       body:
-        "AirPay keeps limits in SOL, not dollars. Dollar references are only mental models for humans. The protocol stores and enforces SOL-denominated capacity.",
+        "OffAir keeps limits in SOL, not dollars. Dollar references are only mental models for humans. The protocol stores and enforces SOL-denominated capacity.",
       note: "Current MVP policy example. Values can change as the protocol is tuned.",
       items: [
         { name: "new", limit: "~0.054 SOL", body: "Small everyday promises for a device with little history." },
@@ -365,7 +365,7 @@ const copy: Record<Locale, RiskPageCopy> = {
       ],
     },
     guardrails: {
-      title: "What AirPay does not promise",
+      title: "What OffAir does not promise",
       body:
         "Clear boundaries make the product safer and easier to understand.",
       items: [
@@ -378,7 +378,7 @@ const copy: Record<Locale, RiskPageCopy> = {
     context: {
       title: "Market context, without copying banks",
       body:
-        "Payment systems around the world already teach users that fraud, reversal, and identity risk need explicit UX. AirPay applies that lesson to offline crypto promises while staying clear that it is not Pix, Zelle, a bank account, or a stored-value product.",
+        "Payment systems around the world already teach users that fraud, reversal, and identity risk need explicit UX. OffAir applies that lesson to offline crypto promises while staying clear that it is not Pix, Zelle, a bank account, or a stored-value product.",
       links: [
         {
           label: "FTC payment app safety guidance",
@@ -387,7 +387,7 @@ const copy: Record<Locale, RiskPageCopy> = {
         },
         {
           label: "Banco Central do Brasil MED guide",
-          body: "Brazilian Pix rules show how mature payment networks use formal fraud, dispute, and return procedures. AirPay uses this only as a risk-communication analogy.",
+          body: "Brazilian Pix rules show how mature payment networks use formal fraud, dispute, and return procedures. OffAir uses this only as a risk-communication analogy.",
           href: "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf",
         },
       ],
@@ -395,7 +395,7 @@ const copy: Record<Locale, RiskPageCopy> = {
     cta: {
       title: "Risk-aware UX is the product boundary.",
       body:
-        "AirPay is designed so offline payments stay useful for communities without hiding that deferred settlement has risk.",
+        "OffAir is designed so offline payments stay useful for communities without hiding that deferred settlement has risk.",
       primary: "Inspect the repository",
       secondary: "Technology flows",
     },
@@ -420,12 +420,12 @@ const copy: Record<Locale, RiskPageCopy> = {
       brand: "/pt/brand",
       language: "/risk-policies",
     },
-    back: "Voltar ao AirPay",
+    back: "Voltar ao OffAir",
     hero: {
       kicker: "Sistema de risco e policies",
-      title: "A camada de confiança do AirPay para promessas offline.",
+      title: "A camada de confiança do OffAir para promessas offline.",
       body:
-        "O AirPay permite criar promessas de pagamento offline com limites, mas não presume que todo dispositivo, carteira ou pessoa é confiável. Score, trust, blocklist, quarentena e policies funcionam juntos como um sistema imunológico da liquidação local.",
+        "O OffAir permite criar promessas de pagamento offline com limites, mas não presume que todo dispositivo, carteira ou pessoa é confiável. Score, trust, blocklist, quarentena e policies funcionam juntos como um sistema imunológico da liquidação local.",
       primary: "Como a decisão funciona",
       secondary: "Ver fluxos técnicos",
       statement: "Confiança é construída, risco é limitado e a liquidação é verificada quando a conexão volta.",
@@ -438,7 +438,7 @@ const copy: Record<Locale, RiskPageCopy> = {
         "No Brasil, imagine a mercearia do bairro, a barraca da feira ou a cantina que conhece os clientes. Quem paga certinho ganha mais flexibilidade. Quem é novo, some por muito tempo ou tem histórico estranho recebe limite menor, aviso ou bloqueio.",
       exampleTitle: "A ideia do cheque digital",
       exampleBody:
-        "Uma promessa offline do AirPay se parece mais com um cheque digital assinado do que com dinheiro final instantâneo. A promessa nasce localmente, depois é sincronizada, reivindicada e liquidada quando a conexão volta.",
+        "Uma promessa offline do OffAir se parece mais com um cheque digital assinado do que com dinheiro final instantâneo. A promessa nasce localmente, depois é sincronizada, reivindicada e liquidada quando a conexão volta.",
     },
     score: {
       kicker: "O que é score?",
@@ -452,7 +452,7 @@ const copy: Record<Locale, RiskPageCopy> = {
       ],
     },
     signals: {
-      title: "O que o AirPay observa",
+      title: "O que o OffAir observa",
       body:
         "O app olha comportamentos que importam quando não existe aprovação online em tempo real. Evidência boa aumenta confiança. Evidência pendente ou inconsistente reduz.",
       items: [
@@ -496,7 +496,7 @@ const copy: Record<Locale, RiskPageCopy> = {
           icon: BadgeCheck,
           title: "Cliente conhecido na feira",
           body:
-            "Uma pessoa compra há meses, sincroniza o app com frequência e nunca teve claim rejeitada. O AirPay pode permitir fluxo rápido e limite local maior.",
+            "Uma pessoa compra há meses, sincroniza o app com frequência e nunca teve claim rejeitada. O OffAir pode permitir fluxo rápido e limite local maior.",
         },
         {
           icon: CircleAlert,
@@ -515,7 +515,7 @@ const copy: Record<Locale, RiskPageCopy> = {
     policies: {
       title: "Trust local, blocklist e quarentena",
       body:
-        "O AirPay separa dúvida leve de risco sério de protocolo. Nem todo sinal suspeito precisa virar banimento global.",
+        "O OffAir separa dúvida leve de risco sério de protocolo. Nem todo sinal suspeito precisa virar banimento global.",
       items: [
         {
           icon: Handshake,
@@ -540,7 +540,7 @@ const copy: Record<Locale, RiskPageCopy> = {
     identityHardening: {
       title: "Continuidade de identidade sem rastrear dados brutos do aparelho",
       body:
-        "O AirPay deixou de tratar wallet nova como reputação totalmente nova. O app deriva um Device Reputation Anchor privado a partir de sinais locais com salt, depois usa lineage de wallets, cooldowns e teto de confiança para dificultar abuso com carteiras descartáveis.",
+        "O OffAir deixou de tratar wallet nova como reputação totalmente nova. O app deriva um Device Reputation Anchor privado a partir de sinais locais com salt, depois usa lineage de wallets, cooldowns e teto de confiança para dificultar abuso com carteiras descartáveis.",
       items: [
         {
           icon: LockKeyhole,
@@ -590,7 +590,7 @@ const copy: Record<Locale, RiskPageCopy> = {
     tiers: {
       title: "Tiers de confiança moldam o limite fast offline.",
       body:
-        "O AirPay mantém limites em SOL, não em dólar. Referências em reais ou dólares servem só como modelo mental para humanos. O protocolo armazena e aplica capacidade denominada em SOL.",
+        "O OffAir mantém limites em SOL, não em dólar. Referências em reais ou dólares servem só como modelo mental para humanos. O protocolo armazena e aplica capacidade denominada em SOL.",
       note: "Exemplo de policy atual do MVP. Os valores podem mudar conforme o protocolo for calibrado.",
       items: [
         { name: "new", limit: "~0,054 SOL", body: "Promessas pequenas do dia a dia para um dispositivo com pouco histórico." },
@@ -608,7 +608,7 @@ const copy: Record<Locale, RiskPageCopy> = {
       ],
     },
     guardrails: {
-      title: "O que o AirPay não promete",
+      title: "O que o OffAir não promete",
       body:
         "Limites claros deixam o produto mais seguro e mais fácil de entender.",
       items: [
@@ -621,7 +621,7 @@ const copy: Record<Locale, RiskPageCopy> = {
     context: {
       title: "Contexto de mercado, sem copiar bancos",
       body:
-        "Sistemas de pagamento já educam usuários sobre fraude, contestação e cuidado com destinatário. O AirPay aplica essa lição às promessas cripto offline, deixando claro que não é Pix, banco, conta digital nem produto de valor armazenado.",
+        "Sistemas de pagamento já educam usuários sobre fraude, contestação e cuidado com destinatário. O OffAir aplica essa lição às promessas cripto offline, deixando claro que não é Pix, banco, conta digital nem produto de valor armazenado.",
       links: [
         {
           label: "Guia MED do Banco Central",
@@ -638,7 +638,7 @@ const copy: Record<Locale, RiskPageCopy> = {
     cta: {
       title: "UX com risco visível é parte do produto.",
       body:
-        "O AirPay foi desenhado para manter pagamentos offline úteis para comunidades sem esconder que liquidação posterior envolve risco.",
+        "O OffAir foi desenhado para manter pagamentos offline úteis para comunidades sem esconder que liquidação posterior envolve risco.",
       primary: "Inspecionar repositório",
       secondary: "Fluxos técnicos",
     },
@@ -650,7 +650,7 @@ function Header({ page }: { page: RiskPageCopy }) {
     <header className="sticky top-0 z-50 border-b border-black/10 bg-[#f8faf5]/92 backdrop-blur-xl">
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8">
         <Link href={page.routes.home} className="focus-ring group inline-flex items-center">
-          <AirPayLogo className="h-12 w-28 transition-transform group-hover:scale-105" />
+          <OffAirLogo className="h-12 w-28 transition-transform group-hover:scale-105" />
         </Link>
         <div className="hidden items-center gap-6 text-sm text-[#566154] lg:flex">
           <Link className="transition hover:text-[#101810]" href={page.routes.home}>{page.nav.product}</Link>

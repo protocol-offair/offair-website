@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import { BrandManualPage } from "../../ui/BrandManualPage";
 
 export const metadata: Metadata = {
-  title: "Manual de Marca AirPay",
+  title: "Manual de Marca OffAir",
   description:
-    "Manual público de marca, UX e linguagem do AirPay para comunidade, protocolo e wallet self-custody.",
+    "Manual público de marca, UX e linguagem do OffAir para comunidade, protocolo e wallet self-custody.",
   alternates: {
     canonical: "/pt/brand",
     languages: {
