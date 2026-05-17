@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { CookieConsentAnalytics } from "./ui/CookieConsentAnalytics";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://offair.digital-directive.com"),
@@ -39,7 +40,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <CookieConsentAnalytics />
+        {children}
+      </body>
     </html>
   );
 }
