@@ -14,6 +14,6 @@ export function GET() {
     githubRelease: githubLatestReleaseUrl,
     githubAsset: githubLatestAndroidApkUrl,
     filename: "mobair-android-latest.apk",
-    sha256: "2542d7558c598ccad57c585d88125855f852e415384db89567b58f723d70d635",
+    sha256: "54631e044491da6e5a54f2a3b2591721c6025e869a57159419460087a6723971",
   });
 }

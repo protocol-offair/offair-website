@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://airpay.digital-directive.com"),
+  metadataBase: new URL("https://offair.digital-directive.com"),
   title: {
     default: "OffAir - Risk-Controlled Offline Payment Protocol",
     template: "%s | OffAir",
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "OffAir - Risk-Controlled Offline Payment Protocol",
     description:
       "A trust-aware offline promise protocol with backend risk policy, OffAir reserves, and Solana audit trails.",
-    url: "https://airpay.digital-directive.com",
+    url: "https://offair.digital-directive.com",
     siteName: "OffAir",
     type: "website",
   },

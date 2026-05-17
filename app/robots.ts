@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const baseUrl = "https://airpay.digital-directive.com";
+const baseUrl = "https://offair.digital-directive.com";
 
 export default function robots(): MetadataRoute.Robots {
   return {

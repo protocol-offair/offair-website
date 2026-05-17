@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const baseUrl = "https://airpay.digital-directive.com";
+const baseUrl = "https://offair.digital-directive.com";
 const lastModified = new Date("2026-05-16");
 
 export default function sitemap(): MetadataRoute.Sitemap {
